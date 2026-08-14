@@ -6,5 +6,5 @@ first file - line 5 edited step8
 first file - line 6
 first file - line 7
 first file - line 8
-first file - line 9
-first file - line 10
+first file - line 9 EDITED IN FOLDER2
+first file - line 10 EDITED IN FOLDER2
